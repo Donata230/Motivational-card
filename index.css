@@ -1,0 +1,60 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #c89b3c;
+  text-align: center;
+}
+
+header {
+  padding: 30px;
+  background: white;
+}
+
+header h1 {
+  color: #c89b3c;
+}
+
+header p {
+  color: gray;
+}
+
+.quotes-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+  padding: 40px;
+}
+
+.hex-card {
+  width: 250px;
+  height: 150px;
+  background: white;
+  clip-path: polygon(
+    25% 5%, 
+    75% 5%, 
+    100% 50%, 
+    75% 95%, 
+    25% 95%, 
+    0% 50%
+  );
+  
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 20px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+
+  transition: transform 0.4s, box-shadow 0.4s;
+}
+
+.hex-card p {
+  font-size: 14px;
+  color: #333;
+}
+
+.hex-card:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 25px rgba(200,155,60,0.5);
+}
